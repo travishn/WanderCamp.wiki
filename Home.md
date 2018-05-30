@@ -4,8 +4,12 @@ Welcome to the HipsterCamp wiki!
 
 [HipsterCamp Heroku]()
 
-+[MVP List](mvp-list)
-+[Routes](routes)
-+[Sample State](sample-state)
-+[Component Hierarchy](component-hierarchy)
-+[Wireframes](wireframes)
+[MVP List](mvp-list)
+<br>
+[Routes](routes)
+<br>
+[Sample State](sample-state)
+<br>
+[Component Hierarchy](component-hierarchy)
+<br>
+[Wireframes](wireframes)
