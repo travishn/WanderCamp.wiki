@@ -1,7 +1,7 @@
 # HipsterCamp Schema
 
 
-## Users
+### Users
 | Column      | Data         | Details   |
 | ------------- |:-------------:| -----:|
 | id    | integer | not null, primary key |
