@@ -1,4 +1,4 @@
-## HipsterCamp Schema
+# HipsterCamp Schema
 
 | Column Name        | Data         | Details |
 | ------------- |:-------------:| -----:|
