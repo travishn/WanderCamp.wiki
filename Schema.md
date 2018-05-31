@@ -2,7 +2,7 @@
 
 
 ## Users
-| Column Name        | Data         | Details |
+| Column      | Data         | Details |
 | ------------- |:-------------:| -----:|
 | id    | right-aligned | $1600 |
 | first_name   | centered      |   $12 |
