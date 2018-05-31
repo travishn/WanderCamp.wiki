@@ -10,3 +10,8 @@
 | username | string | not null, indexed, unique |
 | password_digest | string | not null |
 | session_token | string | not null, indexed, unique |
+
+### Listings
+|Column|Data|Details|
+|------|:---:|-----:|
+|id|integer|not null, primary key|
