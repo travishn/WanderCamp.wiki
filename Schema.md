@@ -34,6 +34,13 @@
 |listing_id|integer|not null, foreign key, indexed|
 |image_url|string|not null, unique|
 
+### Activities
+|Column|Data|Details|
+|------|:---:|-----:|
+|id|integer|not null, primary key|
+|listing_id|integer|not null, foreign key, indexed|
+|name|string|not null|
+
 ### Reviews
 |Column|Data|Details|
 |------|:---:|-----:|
