@@ -33,7 +33,7 @@
 |------|:---:|-----:|
 |id|integer|not null, primary key|
 |listing_id|integer|not null, foreign key, indexed|
-|image_url|string|not null, unique|
+|img_url|string|not null, unique|
 
 ### Activities
 |Column|Data|Details|
