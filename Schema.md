@@ -17,5 +17,7 @@
 |id|integer|not null, primary key|
 |listing|string|not null|
 |description|textarea|not null|
-|check_in|integer|not null|
-|check_out|integer|not null|
+|check_in|string|not null|
+|check_out|string|not null|
+|cancellation_policy|string|not null|
+
