@@ -50,7 +50,7 @@
 |author_id|integer|not null, foreign key, indexed|
 |body|textarea|not null|
 |created_at|datetime|not null|
-|updated_at|datetime|not null|
+|updated_at|datetime||
 
 ### Reservations
 |Column|Data|Details|
