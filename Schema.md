@@ -2,7 +2,7 @@
 
 
 ## Users
-| Column      | Data         |    Details    |
+| Column      | Data         |    Details<!-- .element: style="text-align:center;" -->    |
 | ------------- |:-------------:| -----:|
 | id    | integer | not null, primary key |
 | first_name   | string     |  not null |
