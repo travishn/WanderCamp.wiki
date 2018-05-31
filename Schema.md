@@ -4,6 +4,9 @@
 ## Users
 | Column Name        | Data         | Details |
 | ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| id    | right-aligned | $1600 |
+| first_name   | centered      |   $12 |
+| last_name | are neat      |    $1 |
+| username | | |
+| password_digest | | |
+| session_token | | |
