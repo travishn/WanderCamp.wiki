@@ -1,4 +1,4 @@
-# Component Hierarchy with Wireframes
+# Wireframes
 
 [[images/HomePage.png]]
 [[images/SessionForm.png]]
