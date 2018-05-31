@@ -14,6 +14,7 @@
 ### Listings
 |Column|Data|Details|
 |------|:---:|-----:|
+|host_id|integer|not null, foreign key, indexed|
 |id|integer|not null, primary key|
 |listing|string|not null|
 |description|textarea|not null|
@@ -25,7 +26,6 @@
 |price|integer|not null|
 |max_capacity|integer|not null|
 |type|string|not null|
-|host_id|integer|not null, foreign key, indexed|
 
 ### ListingPhotos
 |Column|Data|Details|
