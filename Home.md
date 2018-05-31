@@ -12,4 +12,3 @@ Welcome to the HipsterCamp wiki!
 <br>
 [Component Hierarchy](component-hierarchy)
 <br>
-[Wireframes](wireframes)
