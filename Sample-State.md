@@ -61,7 +61,8 @@
         listing_reservation_ids: [8, 9]
       }
     },
-    #Ask how to implement this... Required joins table??
+
+    #Required joins table??
     activities: {
       1: {
         id: 1,
