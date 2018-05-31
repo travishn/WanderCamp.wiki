@@ -4,9 +4,9 @@
 ## Users
 | Column      | Data         | Details |
 | ------------- |:-------------:| -----:|
-| id    | right-aligned | $1600 |
-| first_name   | centered      |   $12 |
-| last_name | are neat      |    $1 |
-| username | | |
-| password_digest | | |
-| session_token | | |
+| id    | integer | $1600 |
+| first_name   | string     |   $12 |
+| last_name | string     |    $1 |
+| username | string | |
+| password_digest | string | |
+| session_token | string | |
