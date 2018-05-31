@@ -25,6 +25,21 @@
 |price|integer|not null|
 |max_capacity|integer|not null|
 |type|string|not null|
-|host_id|integer|not null|
+|host_id|integer|not null, foreign key, indexed|
 
+### ListingPhotos
+|Column|Data|Details|
+|------|:---:|-----:|
+|id|integer|not null, primary key|
+|listing_id|integer|not null, foreign key, indexed|
+|image_url|string|not null, unique|
+
+### Reviews
+|Column|Data|Details|
+|------|:---:|-----:|
+|id|integer|not null, primary key|
+|listing_id|integer|not null, foreign key, indexed|
+|author_id|integer|not null, foreign key, indexed|
+|body|textarea|not null|
+|created_on|datetime|not null|
 
