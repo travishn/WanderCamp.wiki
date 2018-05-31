@@ -25,6 +25,6 @@
 |price_per_night|integer|not null|
 |max_capacity|integer|not null|
 |type|string|not null|
-
+|host_id|integer|not null|
 
 
