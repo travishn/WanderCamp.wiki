@@ -40,7 +40,7 @@
 |------|:---:|-----:|
 |id|integer|not null, primary key|
 |listing_id|integer|not null, foreign key, indexed|
-|name|string|not null|
+|activity|string|not null|
 
 ### Reviews
 |Column|Data|Details|
