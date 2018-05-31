@@ -20,4 +20,11 @@
 |check_in|string|not null|
 |check_out|string|not null|
 |cancellation_policy|string|not null|
+|pets_allowed|boolean|not null|
+|terrain|string|not null|
+|price_per_night|integer|not null|
+|max_capacity|integer|not null|
+|type|string|not null|
+
+
 
