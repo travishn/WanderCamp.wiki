@@ -41,5 +41,15 @@
 |listing_id|integer|not null, foreign key, indexed|
 |author_id|integer|not null, foreign key, indexed|
 |body|textarea|not null|
-|created_on|datetime|not null|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
 
+### Reservations
+|Column|Data|Details|
+|------|:---:|-----:|
+|id|integer|not null, primary key|
+|listing_id|integer|not null, foreign key, indexed|
+|guest_id|integer|not null, foreign key, indexed|
+|start_date|date|not null|
+|end_date|date|not null|
+|num_guests|integer|not null|
