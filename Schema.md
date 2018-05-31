@@ -1,7 +1,7 @@
 # HipsterCamp Schema
 
 
-# Users
+## Users
 | Column Name        | Data         | Details |
 | ------------- |:-------------:| -----:|
 | col 3 is      | right-aligned | $1600 |
