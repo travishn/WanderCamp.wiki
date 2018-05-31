@@ -15,3 +15,7 @@
 |Column|Data|Details|
 |------|:---:|-----:|
 |id|integer|not null, primary key|
+|listing|string|not null|
+|description|textarea|not null|
+|check_in|integer|not null|
+|check_out|integer|not null|
