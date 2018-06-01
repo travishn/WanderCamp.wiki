@@ -12,8 +12,14 @@ ___
 
 ## API Endpoints
 
-### `users`
-* `POST api/users` - sign up
+### `Users`
+* `POST /api/users` - sign up
+* `GET /api/users/:id` - user info (will include his/her reservations)
 
-### `listings`
-* `GET api/listings` - returns relevant listings (filtered by `data`/`params`)
+### `Listings`
+* `GET /api/listings` - returns relevant listings (filtered by `data`/`params`)
+* `GET /api/listings/:id` - returns target listing
+
+### 'Reservations`
+* `POST /api/listings/:id/reservations`- creates reservation for listing
+* `DELETE /api/reservations/:id` - deletes reservation
