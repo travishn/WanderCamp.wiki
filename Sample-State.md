@@ -1,6 +1,6 @@
 # Sample State
 
-```ruby
+```javascript
 {
   entities: {
     users: {
@@ -12,7 +12,7 @@
         zip_code: 92130,
         img_url: "./images/travishn.png",
         listing_reservation_ids: [8]
-      }
+      },
       2: {
         id: 2,
         first_name: 'Bob',
@@ -42,7 +42,7 @@
         listing_photo_ids: [1, 4, 3],
         listing_review_ids: [2, 4, 6],
         listing_reservation_ids: [1,3,7]
-      }
+      },
 
       8: {
         id: 8,
@@ -64,7 +64,7 @@
       }
     },
 
-    #Required joins table?? Many to many relationship
+    // Required joins table?? Many to many relationship
     activities: {
       1: {
         id: 1,
@@ -91,7 +91,7 @@
       }
     },
 
-      #can look at cats99 to see how to deal with reservation conflicts with existing reservations
+      // can look at cats99 to see how to deal with reservation conflicts with existing reservations
       reservations: {
         13: {
           id: 13,
@@ -109,7 +109,8 @@
   },
   errors: {
     login: ["Incorrect username or password"],
-    createReview: ["Comment cannot be blank"]
+    createReview: ["Comment cannot be blank"],
+    createReservation: ["Please select proper check-in and check-out dates"]
   },
   session: { id: 57 }
   }
