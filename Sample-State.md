@@ -20,7 +20,7 @@
         username: "hipsterdude",
         zip_code: 94704,
         img_url: "./images/hipsterdude.png",
-        listing_reservation_ids: [8]
+        listing_reservation_ids: [7]
       }
     },
 
