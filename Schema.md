@@ -25,7 +25,7 @@
 |pets_allowed|boolean|not null|
 |terrain|string|not null|
 |price|integer|not null|
-|max_capacity|integer|not null|
+|capacity|integer|not null|
 |type|string|not null|
 
 ### ListingPhotos
