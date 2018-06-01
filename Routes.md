@@ -1,6 +1,6 @@
 # HipsterCamp Routes
 
-### Frontend Routes
+## Frontend Routes
 * `/login`
 * `/signup`
 * `/home`
@@ -9,3 +9,5 @@
 * `listings/:listingId/reviews/:reviewsId/edit` - update a review
 
 ___
+
+## API Endpoints
