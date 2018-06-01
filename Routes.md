@@ -26,7 +26,7 @@ ___
 * `GET /api/listings/:id` - returns target listing
 
 ### `Reservations`
-* `GET /api/users/:id/reservations` - returns all of a users reservations (Needed if we have get in users??)
+* `GET /api/users/:id/reservations` - returns all of a users reservations (Hmm.. do I need if I have get in users??)
 * `POST /api/listings/:id/reservations`- creates reservation for specific listing
 * `DELETE /api/reservations/:id` - deletes reservation
 
