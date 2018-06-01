@@ -3,7 +3,7 @@
 
 ### Users
 | Column      | Data         | Details   |
-| :-------------: |:-------------:| :-----:|
+| ------------- |:-------------:| :-----:|
 | id    | integer | not null, primary key |
 | first_name   | string     |  not null |
 | last_name | string     |   not null |
@@ -14,7 +14,7 @@
 
 ### Listings
 |Column|Data|Details|
-|------|:---:|-----:|
+|------|:---:|:-----:|
 |id|integer|not null, primary key|
 |host_id|integer|not null, foreign key, indexed|
 |listing|string|not null|
@@ -30,21 +30,21 @@
 
 ### ListingPhotos
 |Column|Data|Details|
-|------|:---:|-----:|
+|------|:---:|:-----:|
 |id|integer|not null, primary key|
 |listing_id|integer|not null, foreign key, indexed|
 |img_url|string|not null, unique|
 
 ### Activities
 |Column|Data|Details|
-|------|:---:|-----:|
+|------|:---:|:-----:|
 |id|integer|not null, primary key|
 |listing_id|integer|not null, foreign key, indexed|
 |activity|string|not null|
 
 ### Reviews
 |Column|Data|Details|
-|------|:---:|-----:|
+|------|:---:|:-----:|
 |id|integer|not null, primary key|
 |listing_id|integer|not null, foreign key, indexed|
 |author_id|integer|not null, foreign key, indexed|
@@ -54,7 +54,7 @@
 
 ### Reservations
 |Column|Data|Details|
-|------|:---:|-----:|
+|------|:---:|:-----:|
 |id|integer|not null, primary key|
 |listing_id|integer|not null, foreign key, indexed|
 |guest_id|integer|not null, foreign key, indexed|
