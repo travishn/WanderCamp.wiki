@@ -17,6 +17,10 @@ ___
 * `POST /api/users` - sign up
 * `GET /api/users/:id` - user info (will include his/her reservations)
 
+### `Session`
+* `POST /api/session` - login
+* `DELETE /api/session` - logout
+
 ### `Listings`
 * `GET /api/listings` - returns relevant listings (filtered by `data`/`params`)
 * `GET /api/listings/:id` - returns target listing
@@ -30,4 +34,3 @@ ___
 * `POST /api/listings/:id/reviews` - creates new review for specific listing
 * `PATCH /api/reviews/:id` - updates specific review
 * `DELETE /api/reviews/:id` - deletes specific review
-
