@@ -62,7 +62,7 @@
       }
     },
 
-    #Required joins table??
+    #Required joins table?? Many to many relationship
     activities: {
       1: {
         id: 1,
