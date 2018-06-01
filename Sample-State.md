@@ -9,7 +9,7 @@
         first_name: 'Travis',
         last_name: 'Nguyen',
         username: 'travishn',
-        zip_code: 92130,
+        zipcode: 92130,
         img_url: "./images/travishn.png",
         listing_reservation_ids: [8]
       },
@@ -18,7 +18,7 @@
         first_name: 'Bob',
         last_name: 'Chillen',
         username: "hipsterdude",
-        zip_code: 94704,
+        zipcode: 94704,
         img_url: "./images/hipsterdude.png",
         listing_reservation_ids: [7]
       }
