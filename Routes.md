@@ -14,8 +14,8 @@ ___
 ## API Endpoints
 
 ### `Users`
-* `POST /api/users` - sign up
 * `GET /api/users/:id` - user info (will include his/her reservations)
+* `POST /api/users` - sign up
 
 ### `Session`
 * `POST /api/session` - login
