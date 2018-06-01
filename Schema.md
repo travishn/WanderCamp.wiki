@@ -9,7 +9,7 @@
 | last_name | string     |   not null |
 | username | string | not null, indexed, unique |
 | password_digest | string | not null |
-| zip_code | integer | not null |
+| zipcode | integer | not null |
 | session_token | string | not null, indexed, unique |
 
 ### Listings
