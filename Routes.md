@@ -4,10 +4,13 @@
 * `/login`
 * `/signup`
 * `/home`
-* `/listings or /discover` - listings index page
+* `/listings or /discover` - listings/discover page
 * `/listings/:listingId` - listings show page with reviews
 * `listings/:listingId/reviews/:reviewsId/edit` - update a review
 
 ___
 
 ## API Endpoints
+
+### `users`
+* `POST api/users` - sign up
