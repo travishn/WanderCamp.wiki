@@ -21,5 +21,6 @@ ___
 * `GET /api/listings/:id` - returns target listing
 
 ### 'Reservations`
-* `POST /api/listings/:id/reservations`- creates reservation for listing
+* `POST /api/listings/:id/reservations`- creates reservation for specific listing
 * `DELETE /api/reservations/:id` - deletes reservation
+
