@@ -14,3 +14,6 @@ ___
 
 ### `users`
 * `POST api/users` - sign up
+
+### `listings`
+* `GET api/listings` - returns relevant listings (filtered by `data`/`params`)
