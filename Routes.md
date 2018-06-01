@@ -24,3 +24,9 @@ ___
 * `POST /api/listings/:id/reservations`- creates reservation for specific listing
 * `DELETE /api/reservations/:id` - deletes reservation
 
+### 'Reviews'
+* `GET /api/listings/:id/reviews` - returns all reviews of specific listing
+* `POST /api/listings/:id/reviews` - creates new review for specific listing
+* `PATCH /api/reviews/:id` - updates specific review
+* `DELETE /api/reviews/:id` - deletes specific review
+
