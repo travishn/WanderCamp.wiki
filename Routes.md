@@ -20,11 +20,11 @@ ___
 * `GET /api/listings` - returns relevant listings (filtered by `data`/`params`)
 * `GET /api/listings/:id` - returns target listing
 
-### 'Reservations`
+### `Reservations`
 * `POST /api/listings/:id/reservations`- creates reservation for specific listing
 * `DELETE /api/reservations/:id` - deletes reservation
 
-### 'Reviews'
+### `Reviews`
 * `GET /api/listings/:id/reviews` - returns all reviews of specific listing
 * `POST /api/listings/:id/reviews` - creates new review for specific listing
 * `PATCH /api/reviews/:id` - updates specific review
