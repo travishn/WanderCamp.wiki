@@ -6,7 +6,7 @@
 * `/home`
 * `/listings or /discover` - listings/discover page
 * `/listings/:listingId` - listings show page (includes reviews)
-* `listings/:listingId/reviews/:reviewsId/edit` - update a review
+* `/listings/:listingId/reviews/:reviewsId/edit` - update a review
 
 ___
 
