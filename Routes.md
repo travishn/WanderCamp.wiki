@@ -7,3 +7,5 @@
 * `/listings or /discover` - listings index page
 * `/listings/:listingId` - listings show page with reviews
 * `listings/:listingId/reviews/:reviewsId/edit` - update a review
+
+___
