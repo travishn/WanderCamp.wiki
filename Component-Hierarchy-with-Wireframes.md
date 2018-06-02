@@ -1,6 +1,6 @@
 # Wireframes
 
-![](./HipsterCamp.wiki/images/HomePage.png =100x20)
+<img src="./HipsterCamp.wiki/images/HomePage.png" alt="drawing" style="width: 200px;"/>
 [[images/HomePage.png]]
 [[images/SessionForm.png]]
 [[images/DiscoverPage.png]]
