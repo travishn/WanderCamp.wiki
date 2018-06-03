@@ -19,7 +19,7 @@
 <br>
 [[images/SessionForm.png]]
 
-## Search/Filter
+## Search / Filter
 * `SearchFormContainer`
   * `SearchForm`
 * `FiltersIndexContainer`
