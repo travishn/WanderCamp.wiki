@@ -7,7 +7,9 @@
   * `Footer`
 
 ## Home
-  * `ListingsIndexItem`
+* `SearchFormContainer`
+  * `SearchForm`
+* `ListingsIndexItem`
 <br>
 [[images/HomePage.png]]
 
