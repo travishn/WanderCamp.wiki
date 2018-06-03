@@ -7,7 +7,8 @@
   * `Footer`
 
 ## Home Page
-  * ListingIndexItem
+  * `ListingIndexItem`
+[[images/HomePage.png]]
 
 ## SessionForm
 * `SessionFormContainer`
