@@ -17,7 +17,7 @@
 <br>
 [[images/SessionForm.png]]
 
-## Discover Page
+## Search/Filter
 * `SearchFormContainer`
   * `SearchForm`
 * `FilterIndexContainer`
