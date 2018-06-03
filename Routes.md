@@ -1,7 +1,7 @@
 # HipsterCamp Routes
 
 ## Frontend Routes
-* `/home`
+* `/` - home page
 * `/login`
 * `/signup`
 * `/listings or /discover` - listings/discover page
