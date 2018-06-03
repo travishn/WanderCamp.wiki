@@ -7,7 +7,7 @@
   * `Footer`
 
 ## Home Page
-  * ListingsIndexItem
+  * ListingIndexItem
 
 ## SessionForm
 * `SessionFormContainer`
