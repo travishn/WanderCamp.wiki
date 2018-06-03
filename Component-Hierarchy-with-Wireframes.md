@@ -6,7 +6,7 @@
   * `Main`
   * `Footer`
 
-## Home Page
+## Home
   * `ListingIndexItem`
 <br>
 [[images/HomePage.png]]
@@ -16,6 +16,12 @@
   * `SessionForm`
 [[images/SessionForm.png]]
 
-<img src="./images/HomePage.png" alt="drawing" style="width: 100px;"/>
+## SearchForm
+* `SearchFormContainer`
+  * `SearchForm`
+* `FilterIndexContainer`
+  * `FilterIndex`
+    * `FilterIndexItem`
 [[images/DiscoverPage.png]]
+
 [[images/ListingPage.png]]
