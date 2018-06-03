@@ -10,6 +10,6 @@ Welcome to the HipsterCamp wiki!
 <br>
 [Sample State](sample-state)
 <br>
-[Component Hierarchy](component-hierarchy)
+[Component Hierarchy](component-hierarchy-with-wireframes)
 <br>
 [Schema](schema)
