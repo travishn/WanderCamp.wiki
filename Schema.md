@@ -52,7 +52,7 @@
 |created_at|datetime|not null|
 |updated_at|datetime||
 
-### Reservations
+### Bookings
 |Column|Data|Details|
 |:------:|:---:|:-----:|
 |id|integer|not null, primary key|
