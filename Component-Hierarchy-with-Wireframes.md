@@ -8,6 +8,7 @@
 
 ## Home Page
   * `ListingIndexItem`
+<br>
 [[images/HomePage.png]]
 
 ## SessionForm
