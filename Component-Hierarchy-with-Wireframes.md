@@ -38,3 +38,7 @@
     * `ReviewsIndexItem`
 * `ReviewFormContainer`
   * `ReviewForm`
+
+## Bookings
+* `BookingContainer`
+  * `Booking`
