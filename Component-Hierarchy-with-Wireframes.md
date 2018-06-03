@@ -9,9 +9,9 @@
 ## SessionForm
 * `SessionFormContainer`
   * `SessionForm`
+[[images/SessionForm.png]]
 
 <img src="./images/HomePage.png" alt="drawing" style="width: 100px;"/>
 [[images/HomePage.png]]
-[[images/SessionForm.png]]
 [[images/DiscoverPage.png]]
 [[images/ListingPage.png]]
