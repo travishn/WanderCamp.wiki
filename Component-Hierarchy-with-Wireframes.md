@@ -9,7 +9,6 @@
 ## SessionForm
 * `SessionFormContainer`
   * `SessionForm`
-  * `Login/SignUp` button component
 [[images/SessionForm.png]]
 
 <img src="./images/HomePage.png" alt="drawing" style="width: 100px;"/>
