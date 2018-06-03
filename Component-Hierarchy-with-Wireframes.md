@@ -1,5 +1,4 @@
 # HipsterCamp Component Hierarchy
----
 
 * `App`
   * `Navbar`
