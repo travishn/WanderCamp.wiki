@@ -7,7 +7,7 @@
   * `Footer`
 
 ## Home
-  * `ListingIndexItem`
+  * `ListingsIndexItem`
 <br>
 [[images/HomePage.png]]
 
@@ -26,8 +26,15 @@
 <br>
 [[images/DiscoverPage.png]]
 
-## Listings
+## Listing
 * `ListingContainer`
   * `Listing`
 <br>
 [[images/ListingPage.png]]
+
+## Reviews
+* `ReviewsIndexContainer`
+  * `ReviewsIndex`
+    * `ReviewsIndexItem`
+* `ReviewFormContainer`
+  * `ReviewForm`
