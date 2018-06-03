@@ -20,9 +20,9 @@
 ## Search/Filter
 * `SearchFormContainer`
   * `SearchForm`
-* `FilterIndexContainer`
-  * `FilterIndex`
-    * `FilterIndexItem`
+* `FiltersIndexContainer`
+  * `FiltersIndex`
+    * `FiltersIndexItem`
 <br>
 [[images/DiscoverPage.png]]
 
