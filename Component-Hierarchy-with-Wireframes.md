@@ -11,13 +11,13 @@
 <br>
 [[images/HomePage.png]]
 
-## SessionForm
+## Session Form
 * `SessionFormContainer`
   * `SessionForm`
 <br>
 [[images/SessionForm.png]]
 
-## SearchForm
+## Search Form
 * `SearchFormContainer`
   * `SearchForm`
 * `FilterIndexContainer`
@@ -26,4 +26,7 @@
 <br>
 [[images/DiscoverPage.png]]
 
+## Listings
+* `ListingContainer`
+  * `Listing`
 [[images/ListingPage.png]]
