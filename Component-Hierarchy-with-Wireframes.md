@@ -14,6 +14,7 @@
 ## SessionForm
 * `SessionFormContainer`
   * `SessionForm`
+<br>
 [[images/SessionForm.png]]
 
 ## SearchForm
@@ -22,6 +23,7 @@
 * `FilterIndexContainer`
   * `FilterIndex`
     * `FilterIndexItem`
+<br>
 [[images/DiscoverPage.png]]
 
 [[images/ListingPage.png]]
