@@ -14,7 +14,7 @@ ___
 ## API Endpoints
 
 ### `Users`
-* `GET /api/users/:id` - user info (will include his/her reservations)
+* `GET /api/users/:id` - user info (will include his/her bookings)
 * `POST /api/users` - sign up
 
 ### `Session`
@@ -25,10 +25,10 @@ ___
 * `GET /api/listings` - returns relevant listings (filtered by `data`/`params`)
 * `GET /api/listings/:id` - returns target listing
 
-### `Reservations`
-* `GET /api/users/:id/reservations` - returns all of a users reservations (Hmm.. do I need if I have get in users??)
-* `POST /api/listings/:id/reservations`- creates reservation for specific listing
-* `DELETE /api/reservations/:id` - deletes reservation
+### `Bookings`
+* `GET /api/users/:id/bookings` - returns all of a users bookings (Hmm.. do I need if I have get in users??)
+* `POST /api/listings/:id/bookings`- creates booking for specific listing
+* `DELETE /api/bookings/:id` - deletes booking
 
 ### `Reviews`
 * `GET /api/listings/:id/reviews` - returns all reviews of specific listing
