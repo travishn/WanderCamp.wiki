@@ -11,7 +11,7 @@
         username: 'travishn',
         zipcode: 92130,
         img_url: "./images/travishn.png",
-        listing_reservation_ids: [8]
+        listing_booking_ids: [8]
       },
       2: {
         id: 2,
@@ -20,7 +20,7 @@
         username: "hipsterdude",
         zipcode: 94704,
         img_url: "./images/hipsterdude.png",
-        listing_reservation_ids: [7]
+        listing_booking_ids: [7]
       }
     },
 
@@ -41,7 +41,7 @@
         activity_ids: [1, 2, 3, 4],
         listing_photo_ids: [1, 4, 3],
         listing_review_ids: [2, 4, 6],
-        listing_reservation_ids: [1,3,7]
+        listing_booking_ids: [1,3,7]
       },
 
       8: {
@@ -60,7 +60,7 @@
         activity_ids: [2, 4, 7, 8],
         listing_photo_ids: [9, 14, 17, 23, 26],
         listing_review_ids: [1, 3, 5],
-        listing_reservation_ids: [8, 9]
+        listing_booking_ids: [8, 9]
       }
     },
 
@@ -91,8 +91,8 @@
       }
     },
 
-      // can look at cats99 to see how to deal with reservation conflicts with existing reservations
-      reservations: {
+      // can look at cats99 to see how to deal with booking conflicts with existing bookings
+      bookings: {
         13: {
           id: 13,
           listing_id: 8,
@@ -110,7 +110,7 @@
   errors: {
     login: ["Incorrect username or password"],
     createReview: ["Comment cannot be blank"],
-    createReservation: ["Please select proper check-in and check-out dates"]
+    createBooking: ["Please select proper check-in and check-out dates"]
   },
   session: { id: 57 }
   }
