@@ -1,63 +1,63 @@
 # HipsterCamp Schema
 
 
-### Users
+### `Users`
 | Column      | Data         | Details   |
 | :-------------: |:-------------:| :-----:|
-| id    | integer | not null, primary key |
-| first_name   | string     |  not null |
-| last_name | string     |   not null |
-| username | string | not null, indexed, unique |
-| password_digest | string | not null |
-| zipcode | integer | not null |
-| session_token | string | not null, indexed, unique |
+| `id`    | integer | not null, primary key |
+| `first_name`   | string     |  not null |
+| `last_name` | string     |   not null |
+| `username` | string | not null, indexed, unique |
+| `password_digest` | string | not null |
+| `zipcode` | integer | not null |
+| `session_token` | string | not null, indexed, unique |
 
-### Listings
+### `Listings`
 |Column|Data|Details|
 |:------:|:---:|:-----:|
-|id|integer|not null, primary key|
-|host_id|integer|not null, foreign key, indexed|
-|listing|string|not null|
-|description|textarea|not null|
-|check_in|string|not null|
-|check_out|string|not null|
-|cancellation_policy|string|not null|
-|pets_allowed|boolean|not null|
-|terrain|string|not null|
-|price|integer|not null|
-|capacity|integer|not null|
-|type|string|not null|
+|`id`|integer|not null, primary key|
+|`host_id`|integer|not null, foreign key, indexed|
+|`listing`|string|not null|
+|`description`|textarea|not null|
+|`check_in`|string|not null|
+|`check_out`|string|not null|
+|`cancellation_policy`|string|not null|
+|`pets_allowed`|boolean|not null|
+|`terrain`|string|not null|
+|`price`|integer|not null|
+|`capacity`|integer|not null|
+|`type`|string|not null|
 
-### ListingPhotos
+### `ListingPhotos`
 |Column|Data|Details|
 |:------:|:---:|:-----:|
-|id|integer|not null, primary key|
-|listing_id|integer|not null, foreign key, indexed|
-|img_url|string|not null, unique|
+|`id`|integer|not null, primary key|
+|`listing_id`|integer|not null, foreign key, indexed|
+|`img_url`|string|not null, unique|
 
-### Activities
+### `Activities`
 |Column|Data|Details|
 |:------:|:---:|:-----:|
-|id|integer|not null, primary key|
-|listing_id|integer|not null, foreign key, indexed|
-|activity|string|not null|
+|`id`|integer|not null, primary key|
+|`listing_id`|integer|not null, foreign key, indexed|
+|`activity`|string|not null|
 
-### Reviews
+### `Reviews`
 |Column|Data|Details|
 |:------:|:---:|:-----:|
-|id|integer|not null, primary key|
-|listing_id|integer|not null, foreign key, indexed|
-|author_id|integer|not null, foreign key, indexed|
-|body|textarea|not null|
-|created_at|datetime|not null|
-|updated_at|datetime||
+|`id`|integer|not null, primary key|
+|`listing_id`|integer|not null, foreign key, indexed|
+|`author_id`|integer|not null, foreign key, indexed|
+|`body`|textarea|not null|
+|`created_at`|datetime|not null|
+|`updated_at`|datetime||
 
-### Bookings
+### `Bookings`
 |Column|Data|Details|
 |:------:|:---:|:-----:|
-|id|integer|not null, primary key|
-|listing_id|integer|not null, foreign key, indexed|
-|guest_id|integer|not null, foreign key, indexed|
-|start_date|date|not null|
-|end_date|date|not null|
-|num_guests|integer|not null|
+|`id`|integer|not null, primary key|
+|`listing_id`|integer|not null, foreign key, indexed|
+|`guest_id`|integer|not null, foreign key, indexed|
+|`start_date`|date|not null|
+|`end_date`|date|not null|
+|`num_guests`|integer|not null|
