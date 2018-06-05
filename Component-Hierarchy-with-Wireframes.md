@@ -7,6 +7,13 @@
     * `Main`
     * `Footer`
 
+## NavBar
+  * `NavBar`
+  * State: `session`
+  * Components:
+    * `SessionButtonsContainer` + `SessionsButton`
+      
+
 ## Home Page
 * Route: `/`
 * State: 
@@ -18,17 +25,18 @@
 [[images/HomePage.png]]
 
 ## Session Form
+* `LoginFormContainer + SignUpFormContainer`
+    * `SessionForm`
 * Route: `/#/login` and `/#/signup`
 * State: `errors.login`
-* Components:
-  * `LoginFormContainer + SignUpFormContainer`
-    * `SessionForm`
   
 <br>
 [[images/SessionForm.png]]
 <br>
 
 ## Discover
+* `DiscoverContainer`
+  * `Discover`
 * Route: `/#/discover`
 * State: `listings`
 * Components:
