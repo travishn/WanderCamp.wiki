@@ -12,14 +12,14 @@
   * State: `session`
   * Components:
     * `SessionButtonsContainer` + `SessionsButton`
+    * `SearchFormContainer`
+      * `SearchForm`
       
 
 ## Home Page
 * Route: `/`
 * State: 
 * Components: 
-  * `SearchFormContainer`
-    * `SearchForm`
   * `ListingsIndexItem`
 <br>
 [[images/HomePage.png]]
