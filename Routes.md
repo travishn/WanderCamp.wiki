@@ -9,13 +9,14 @@
 * `/signup`
 * `/listings or /discover` - listings/discover page
 * `/listings/:listingId` - listings show page (includes reviews)
+* `/users/:userId` - (BONUS: profile page with all of user's bookings)
 
 ___
 
 ## API Endpoints
 
 ### `Users`
-* `GET /api/users/:user_id` - user info (BONUS: will include his/her bookings)
+* `GET /api/users/:user_id` - user info (BONUS: will include user's bookings)
 * `POST /api/users` - sign up
 
 ### `Session`
