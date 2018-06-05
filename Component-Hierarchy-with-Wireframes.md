@@ -26,13 +26,6 @@
   
 <br>
 [[images/SessionForm.png]]
-
-## Search / Filter
-* `SearchFormContainer`
-  * `SearchForm`
-* `FiltersIndexContainer`
-  * `FiltersIndex`
-    * `FiltersIndexItem`
 <br>
 
 ## Discover/ListingsIndex
@@ -42,7 +35,11 @@
   * ListingsIndexContainer
     * ListingsIndex
       *ListingsIndexItem
-
+  * `SearchFormContainer`
+    * `SearchForm`
+  * `FiltersIndexContainer`
+    * `FiltersIndex`
+      * `FiltersIndexItem`
 [[images/DiscoverPage.png]]
 
 ## Listing
