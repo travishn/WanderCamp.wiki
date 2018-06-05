@@ -21,12 +21,12 @@
   * Logged in users can delete their reviews
 
 ## 5. Bookings
-**Estimated Finish Date: 06/11/2018 (1 day)
+**Estimated Finish Date: 06/11/2018 (1 day)**
   * Logged in users can book a specific listing
   * Logged in users can cancel an existing booking
   
 ## 6. Search Listings
-**Estimated Finish Date: 06/13/2018 (2 days)
+**Estimated Finish Date: 06/13/2018 (2 days)**
   * Users can search for listings filtered by location and availability 
   * Users can utilize pre-defined filters on listings page to modify search params
 
