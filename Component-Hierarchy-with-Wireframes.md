@@ -43,8 +43,6 @@
     * `ListingsIndexItem`
   * `FiltersIndexContainer` + `FiltersIndex`
     * `FiltersIndexItem`
-  * `SearchFormContainer`
-    * `SearchForm`
 <br>
 [[images/DiscoverPage.png]]
 
