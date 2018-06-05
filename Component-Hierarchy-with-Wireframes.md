@@ -18,7 +18,7 @@
 
 ## Home Page
 * Route: `/`
-* State: 
+* State: `listings[:id]`
 * Components: 
   * `ListingsIndexItem`
 <br>
@@ -49,7 +49,7 @@
 ## Listing/Reviews
 * `ListingContainer` + `Listing`
 * Route: `/#/listings/:listingId`
-* State: `listings[:id]`, `reviews[:id]`
+* State: `listings[:listingId]`, `reviews[:listingId]`
 * Components: `ReviewsIndexContainer` + `ReviewsIndex`
   * `ReviewsIndexItem`
 <br>
@@ -59,7 +59,7 @@
 * State: `reviews`, `users`
 * Components:
   * `ReviewsIndexItem`
-    * State: `reviews[:id]`, `users[:id]`
+    * State: `reviews[:listingId]`, `users[:listingId]`
 
 <br>
 
@@ -70,9 +70,11 @@
 
 <br>
 
-[[images/ListingPage.png]]
-
-
 ## Bookings
-* `BookingContainer`
-  * `Booking`
+  * `BookingContainer` + `Booking`
+  * Route: `/listings/:listingId
+  * State: `listings[:listingId]`, `bookings`
+
+<br>
+
+[[images/ListingPage.png]]
