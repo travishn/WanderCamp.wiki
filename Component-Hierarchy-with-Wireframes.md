@@ -75,8 +75,6 @@
 
 [[images/ListingPage2.png]]
 
-<br>
-
 * `NewReviewContainer` + `EditReviewContainer`
   * `ReviewForm`
 * Routes: `/#/reviews/new`, `/#/reviews/:reviewId/edit`
