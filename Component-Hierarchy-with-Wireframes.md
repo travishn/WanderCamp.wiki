@@ -28,7 +28,7 @@
 [[images/SessionForm.png]]
 <br>
 
-## Discover/ListingsIndex
+## Discover
 * Route: `/#/discover`
 * State: `listings`
 * Components:
