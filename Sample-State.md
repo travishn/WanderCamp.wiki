@@ -6,61 +6,61 @@
     users: {
       1: {
         id: 1,
-        first_name: 'Travis',
-        last_name: 'Nguyen',
+        firstName: 'Travis',
+        lastName: 'Nguyen',
         username: 'travishn',
         zipcode: 92130,
-        img_url: "./images/travishn.png",
-        listing_booking_ids: [8]
+        imgUrl: "./images/travishn.png",
+        listingBookingIds: [8]
       },
       2: {
         id: 2,
-        first_name: 'Bob',
-        last_name: 'Chillen',
+        firstName: 'Bob',
+        lastName: 'Chillen',
         username: "hipsterdude",
         zipcode: 94704,
-        img_url: "./images/hipsterdude.png",
-        listing_booking_ids: [7]
+        imgUrl: "./images/hipsterdude.png",
+        listingBookingIds: [7]
       }
     },
 
     listings: {
       7: {
         id: 7,
-        host_id: 1,
+        hostId: 1,
         listing: 'Joshua Tree',
         description: 'Enjoy a night tent camping under the stars with your family and friends',
-        check_in: 'After 2PM',
-        check_out: 'Before 11AM',
-        cancellation_policy: 'Flexible',
-        pets_allowed: true,
+        checkIn: 'After 2PM',
+        checkOut: 'Before 11AM',
+        cancellationPolicy: 'Flexible',
+        petsAllowed: true,
         terrain: "Mountain",
         price: 50,
         capacity: 4,
         type: "Camping",
-        activity_ids: [1, 2, 3, 4],
-        listing_photo_ids: [1, 4, 3],
-        listing_review_ids: [2, 4, 6],
-        listing_booking_ids: [1,3,7]
+        activityIds: [1, 2, 3, 4],
+        listingPhotoIds: [1, 4, 3],
+        listingReviewIds: [2, 4, 6],
+        listingBookingIds: [1,3,7]
       },
 
       8: {
         id: 8,
-        host_id: 2,
+        hostId: 2,
         listing: 'My Beach House',
         description: 'Off the coast of crystal cove, come chill to your hearts content in this glamorous beach house',
-        check_in: 'After 2PM',
-        check_out: 'Before 11AM',
-        cancellation_policy: 'Moderate',
-        pets_allowed: false,
+        checkIn: 'After 2PM',
+        checkOut: 'Before 11AM',
+        cancellationPolicy: 'Moderate',
+        petsAllowed: false,
         terrain: "Beach",
         price: 150,
         capacity: 4,
         type: "Glamping",
-        activity_ids: [2, 4, 7, 8],
-        listing_photo_ids: [9, 14, 17, 23, 26],
-        listing_review_ids: [1, 3, 5],
-        listing_booking_ids: [8, 9]
+        activityIds: [2, 4, 7, 8],
+        listingPhotoIds: [9, 14, 17, 23, 26],
+        listingReviewIds: [1, 3, 5],
+        listingBookingIds: [8, 9]
       }
     },
 
@@ -68,7 +68,6 @@
     activities: {
       1: {
         id: 1,
-        listing_id: 2,
         activity: 'Swimming'
       }
     },
@@ -76,18 +75,18 @@
     listing_photos: {
       9: {
         id: 9,
-        listing_id: 2,
-        img_url: './images/crystal_cove.png'
+        listingId: 2,
+        imgUrl: './images/crystal_cove.png'
       }
     },
 
     reviews: {
       6: {
         id: 6,
-        listing_id: 7,
-        author_id: 2,
+        listingId: 7,
+        authorId: 2,
         body: "Had an awesome time with my brothers!"
-        created_at: "12:34:56 05/30/2018"
+        createdAt: "12:34:56 05/30/2018"
       }
     },
 
@@ -95,11 +94,11 @@
       bookings: {
         13: {
           id: 13,
-          listing_id: 8,
-          guest_id: 1,
-          start_date: 06/01/2018,
-          end_date: 06/03/2018,
-          num_guests: 3
+          listingId: 8,
+          guestId: 1,
+          startDate: 06/01/2018,
+          endDate: 06/03/2018,
+          numGuests: 3
         }
       }
     }
