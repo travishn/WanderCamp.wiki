@@ -54,10 +54,14 @@
   * `ReviewsIndexItem`
 <br>
 
+* `ReviewsIndexContainer` + `ReviewsIndex`
+  * `ReviewsIndexItem`
+*
+
 * `NewReviewContainer` + `EditReviewContainer`
   * `ReviewForm`
-  * `/#/reviews/new`, `/#/reviews/:reviewId/edit`
-  * State: `errors.reviewForm`
+* Routes: `/#/reviews/new`, `/#/reviews/:reviewId/edit`
+* State: `errors.reviewForm`
 <br>
 [[images/ListingPage.png]]
 
