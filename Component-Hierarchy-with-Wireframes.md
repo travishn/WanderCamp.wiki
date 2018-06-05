@@ -55,8 +55,11 @@
 <br>
 
 * `ReviewsIndexContainer` + `ReviewsIndex`
+* Route: `/listings/:listingId`
+* State: `reviews`, `users`
+* Components:
   * `ReviewsIndexItem`
-*
+    * State: `reviews[:id]`, `users[:id]`
 
 <br>
 
