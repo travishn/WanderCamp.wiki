@@ -70,9 +70,9 @@
 
 <br>
 
-## Bookings
+* Bookings
   * `BookingContainer` + `Booking`
-  * Route: `/listings/:listingId
+  * Route: `/listings/:listingId`
   * State: `listings[:listingId]`, `bookings`
 
 <br>
