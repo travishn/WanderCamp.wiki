@@ -35,8 +35,7 @@
 <br>
 
 ## Discover
-* `DiscoverContainer`
-  * `Discover`
+* `DiscoverContainer` + `Discover`
 * Route: `/#/discover`
 * State: `listings`
 * Components:
