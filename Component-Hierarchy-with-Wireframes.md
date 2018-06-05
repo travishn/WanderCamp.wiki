@@ -18,8 +18,12 @@
 [[images/HomePage.png]]
 
 ## Session Form
-* `SessionFormContainer`
-  * `SessionForm`
+* Route: `/#/login` and `/#/signup`
+* State: `errors.login`
+* Components:
+  * `LoginFormContainer + SignUpFormContainer`
+    * `SessionForm`
+  
 <br>
 [[images/SessionForm.png]]
 
