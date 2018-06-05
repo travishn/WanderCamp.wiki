@@ -34,6 +34,15 @@
   * `FiltersIndex`
     * `FiltersIndexItem`
 <br>
+
+## Discover/ListingsIndex
+* Route: `/#/discover`
+* State: `listings`
+* Components:
+  * ListingsIndexContainer
+    * ListingsIndex
+      *ListingsIndexItem
+
 [[images/DiscoverPage.png]]
 
 ## Listing
