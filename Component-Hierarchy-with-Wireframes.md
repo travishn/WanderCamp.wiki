@@ -67,17 +67,21 @@
 
 <br>
 
-* `NewReviewContainer` + `EditReviewContainer`
-  * `ReviewForm`
-* Routes: `/#/reviews/new`, `/#/reviews/:reviewId/edit`
-* State: `errors.reviewForm`
-
-<br>
-
 * `BookingContainer` + `Booking`
   * Route: `/listings/:listingId`
   * State: `listings[:listingId]`, `bookings`
 
 <br>
 
-[[images/ListingPage.png]]
+[[images/ListingPage2.png]]
+
+<br>
+
+* `NewReviewContainer` + `EditReviewContainer`
+  * `ReviewForm`
+* Routes: `/#/reviews/new`, `/#/reviews/:reviewId/edit`
+* State: `errors.reviewForm
+
+<br>`
+
+[[images/ReviewPage.png]]
