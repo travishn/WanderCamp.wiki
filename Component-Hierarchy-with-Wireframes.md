@@ -50,21 +50,21 @@
 <br>
 [[images/DiscoverPage.png]]
 
-## Listing
+## Listing/Reviews
+* `ListingContainer` + `Listing`
 * Route: `/#/listings/:listingId`
-* State: listings[:id]
-* Components:
-  * `ListingContainer`
-    * `Listing`
+* State: `listings[:id]`, `reviews[:id]`
+* Components: * `ReviewsIndexContainer`
+  * `ReviewsIndex`
+    * `ReviewsIndexItem`
+<br>
+* `NewReviewContainer` + `EditReviewContainer`
+  * `ReviewForm`
+  * `/#/reviews/new`, `/#/reviews/:reviewId/edit`
+  * State: `errors.reviewForm`
 <br>
 [[images/ListingPage.png]]
 
-## Reviews
-* `ReviewsIndexContainer`
-  * `ReviewsIndex`
-    * `ReviewsIndexItem`
-* `ReviewFormContainer`
-  * `ReviewForm`
 
 ## Bookings
 * `BookingContainer`
