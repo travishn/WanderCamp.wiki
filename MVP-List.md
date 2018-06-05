@@ -10,8 +10,8 @@
 
 ## 3. Listings
 **Estimated Finish Date: 06/09/2018 (2 days)**
-  * Users can view specific listings
-  * Logged in users can create listings
+  * Users can view discover page that contains all the listings
+  * Users can view specific listing and listing information
 
 ## 4. Reviews
 **Estimated Finish Date: 06/10/2018 (1 day)**
@@ -38,4 +38,4 @@
 ## 8. User Profile
   * Logged in users can view past and upcoming bookings
   * Logged in users can add or change their profile picture
-  * Logged in users can view the date they joined
+  * Logged in users can create listings
