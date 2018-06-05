@@ -2,7 +2,7 @@ Welcome to the HipsterCamp wiki!
 
 #HipsterCamp Proposal
 
-[HipsterCamp Heroku]()
+[HipsterCamp Live Link]()
 
 [MVP List](mvp-list)
 <br>
