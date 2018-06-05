@@ -1,9 +1,9 @@
 
 ## 1. Hosting on Heroku
-### Estimated Finish Date: 06/07/2018
+**Estimated Finish Date: 06/07/2018**
 
 ## 2. New account creation, login, guest/demo login
-### Estimated Finish Date: 06/09/2018 (2 days)
+**Estimated Finish Date: 06/09/2018 (2 days)
   * Users can sign up, login, and logout
   * Users can utilize demo login feature
   * Users are restricted from accessing certain features unless logged in
