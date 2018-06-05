@@ -15,7 +15,7 @@ ___
 ## API Endpoints
 
 ### `Users`
-* `GET /api/users/:listingId` - user info (BONUS: will include his/her bookings)
+* `GET /api/users/:user_id` - user info (BONUS: will include his/her bookings)
 * `POST /api/users` - sign up
 
 ### `Session`
@@ -24,17 +24,17 @@ ___
 
 ### `Listings`
 * `GET /api/listings` - returns relevant listings (filtered by `data`/`params`)
-* `GET /api/listings/:listingId` - returns target listing
+* `GET /api/listings/:listing_id` - returns target listing
 * `POST /api/listings` - creates a listing
-* `PATCH /api/listings/:listingId` - updates specific listing
-* `DELETE /api/listings/:listingId` - deletes specific listing
+* `PATCH /api/listings/:listing_id` - updates specific listing
+* `DELETE /api/listings/:listing_id` - deletes specific listing
 
 ### `Bookings`
-* `POST /api/listings/:listingId/bookings`- creates booking for specific listing
-* `DELETE /api/bookings/:listingId` - deletes booking
+* `POST /api/listings/:listing_id/bookings`- creates booking for specific listing
+* `DELETE /api/bookings/:listing_id` - deletes booking
 
 ### `Reviews`
-* `GET /api/listings/:listingId/reviews` - returns all reviews of specific listing
-* `POST /api/listings/:listingId/reviews` - creates new review for specific listing
-* `PATCH /api/reviews/:listingId` - updates specific review
-* `DELETE /api/reviews/:listingId` - deletes specific review
+* `GET /api/listings/:listing_id/reviews` - returns all reviews of specific listing
+* `POST /api/listings/:listing_id/reviews` - creates new review for specific listing
+* `PATCH /api/reviews/:listing_id` - updates specific review
+* `DELETE /api/reviews/:listing_id` - deletes specific review
