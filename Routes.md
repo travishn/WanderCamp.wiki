@@ -16,7 +16,7 @@ ___
 ## API Endpoints
 
 ### `Users`
-* `GET /api/users/:user_id` - user info (BONUS: will include user's bookings)
+* `GET /api/users/:user_id` - (BONUS: gets all of the user's bookings)
 * `POST /api/users` - sign up
 
 ### `Session`
