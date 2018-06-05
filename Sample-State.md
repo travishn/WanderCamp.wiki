@@ -72,7 +72,7 @@
       }
     },
 
-    listing_photos: {
+    listingPhotos: {
       9: {
         id: 9,
         listingId: 2,
