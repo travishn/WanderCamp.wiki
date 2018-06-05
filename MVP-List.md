@@ -15,9 +15,9 @@
 
 ## 4. Reviews
 **Estimated Finish Date: 06/10/2018 (1 day)**
-  * Users can read reviews for a specific listing
+  * Users can read a list of reviews for a specific listing
   * Logged in users can create reviews for specific listing
-  * Logged in users can update their reviews
+  * Logged in users can edit their reviews
   * Logged in users can delete their reviews
 
 ## 5. Bookings
@@ -38,4 +38,4 @@
 ## 8. User Profile
   * Logged in users can view past and upcoming bookings
   * Logged in users can add or change their profile picture
-  * Logged in users can create listings
+  * Logged in users can create, edit, delete their own listings
