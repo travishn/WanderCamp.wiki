@@ -46,8 +46,11 @@
 [[images/DiscoverPage.png]]
 
 ## Listing
-* `ListingContainer`
-  * `Listing`
+* Route: `/#/listings/:listingId`
+* State: listings[:id]
+* Components:
+  * `ListingContainer`
+    * `Listing`
 <br>
 [[images/ListingPage.png]]
 
