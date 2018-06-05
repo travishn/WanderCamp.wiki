@@ -1,15 +1,19 @@
 # HipsterCamp Component Hierarchy
 
 ## General
-* `App`
-  * `Navbar`
-  * `Main`
-  * `Footer`
+* `Root`
+  * `App`
+    * `Navbar`
+    * `Main`
+    * `Footer`
 
-## Home
-* `SearchFormContainer`
-  * `SearchForm`
-* `ListingsIndexItem`
+## Home Page
+* Route: `/`
+* State: 
+* Components: 
+  * `SearchFormContainer`
+    * `SearchForm`
+  * `ListingsIndexItem`
 <br>
 [[images/HomePage.png]]
 
