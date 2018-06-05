@@ -21,7 +21,11 @@
 * State: `listings[:id]`
 * Components: 
   * `ListingsIndexItem`
+  * `SearchFormContainer`
+    * `SearchForm`
+
 <br>
+
 [[images/HomePage.png]]
 
 ## Session Form
