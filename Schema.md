@@ -21,7 +21,7 @@
 |:------:|:---:|:-----:|
 |`id`|integer|not null, primary key|
 |`host_id`|integer|not null, foreign key, indexed|
-|`title`|string|not null, unique|
+|`title`|string|not null, indexed, unique|
 |`description`|textarea|not null|
 |`check_in`|string|not null, indexed|
 |`check_out`|string|not null, indexed|
@@ -33,6 +33,7 @@
 |`type`|string|not null|
 
 * index on foreign key `host_id`, which references the `Users` table
+* index on `title, unique: true`
 * index on `check_in` and `check_out` as quick search fields
 
 ### `ListingPhotos`
