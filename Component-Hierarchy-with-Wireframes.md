@@ -39,14 +39,12 @@
 * Route: `/#/discover`
 * State: `listings`
 * Components:
-  * `ListingsIndexContainer`
-    * `ListingsIndex`
-      * `ListingsIndexItem`
+  * `ListingsIndexContainer` + `ListingsIndex`
+    * `ListingsIndexItem`
+  * `FiltersIndexContainer` + `FiltersIndex`
+    * `FiltersIndexItem`
   * `SearchFormContainer`
     * `SearchForm`
-  * `FiltersIndexContainer`
-    * `FiltersIndex`
-      * `FiltersIndexItem`
 <br>
 [[images/DiscoverPage.png]]
 
@@ -54,9 +52,8 @@
 * `ListingContainer` + `Listing`
 * Route: `/#/listings/:listingId`
 * State: `listings[:id]`, `reviews[:id]`
-* Components: * `ReviewsIndexContainer`
-  * `ReviewsIndex`
-    * `ReviewsIndexItem`
+* Components: `ReviewsIndexContainer` + `ReviewsIndex`
+  * `ReviewsIndexItem`
 <br>
 
 * `NewReviewContainer` + `EditReviewContainer`
