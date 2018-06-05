@@ -1,6 +1,9 @@
 # HipsterCamp Routes
 
-## Frontend Routes
+## HTML
+* `GET #StaticPagesController#root`
+
+## Front End Routes
 * `/` - home page
 * `/login`
 * `/signup`
