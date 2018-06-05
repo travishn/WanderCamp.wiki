@@ -32,14 +32,15 @@
 * Route: `/#/discover`
 * State: `listings`
 * Components:
-  * ListingsIndexContainer
-    * ListingsIndex
-      *ListingsIndexItem
+  * `ListingsIndexContainer`
+    * `ListingsIndex`
+      * `ListingsIndexItem`
   * `SearchFormContainer`
     * `SearchForm`
   * `FiltersIndexContainer`
     * `FiltersIndex`
       * `FiltersIndexItem`
+<br>
 [[images/DiscoverPage.png]]
 
 ## Listing
