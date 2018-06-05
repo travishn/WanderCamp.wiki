@@ -1,6 +1,6 @@
 Welcome to the HipsterCamp wiki!
 
-#HipsterCamp Proposal
+# HipsterCamp Proposal
 
 [HipsterCamp Live Link]()
 
