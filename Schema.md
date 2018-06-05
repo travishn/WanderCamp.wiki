@@ -32,7 +32,7 @@
 |`capacity`|integer|not null|
 |`type`|string|not null|
 
-* index on foreign key `host_id`, which references the `Users` table
+* index on `host_id`, which references the `Users` table
 * index on `title, unique: true`
 * index on `check_in` and `check_out` as quick search fields
 
@@ -43,7 +43,7 @@
 |`listing_id`|integer|not null, foreign key, indexed|
 |`img_url`|string|not null, unique|
 
-* index on foreign key `listing_id`, which references the `Listings` table
+* index on `listing_id`, which references the `Listings` table
 
 ### `Activities`
 |Column|Data|Details|
@@ -61,8 +61,8 @@
 |`created_at`|datetime|not null|
 |`updated_at`|datetime||
 
-* index on foreign key `listing_id`, which references the `Listings` table
-* index on foreign key `author_id`, which references the `Users` table
+* index on `listing_id`, which references the `Listings` table
+* index on `author_id`, which references the `Users` table
 
 ### `Bookings`
 |Column|Data|Details|
@@ -74,6 +74,6 @@
 |`end_date`|date|not null, indexed|
 |`num_guests`|integer|not null, indexed|
 
-* index on foreign key `listing_id`, which references the `Listings` table
-* index on foreign key `guest_id`, which references the `Users` table
+* index on `listing_id`, which references the `Listings` table
+* index on `guest_id`, which references the `Users` table
 * index on `start_date`, `end_date`, and `num_guests` as quick search fields
