@@ -18,7 +18,7 @@
 |:------:|:---:|:-----:|
 |`id`|integer|not null, primary key|
 |`host_id`|integer|not null, foreign key, indexed|
-|`listing`|string|not null|
+|`title`|string|not null|
 |`description`|textarea|not null|
 |`check_in`|string|not null|
 |`check_out`|string|not null|
