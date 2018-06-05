@@ -10,6 +10,7 @@
 | `username` | string | not null, indexed, unique |
 | `password_digest` | string | not null |
 | `zipcode` | integer | not null |
+|`img_url` | string | not null
 | `session_token` | string | not null, indexed, unique |
 
 ### `Listings`
