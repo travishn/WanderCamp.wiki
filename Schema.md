@@ -18,10 +18,10 @@
 |:------:|:---:|:-----:|
 |`id`|integer|not null, primary key|
 |`host_id`|integer|not null, foreign key, indexed|
-|`title`|string|not null|
+|`title`|string|not null, unique|
 |`description`|textarea|not null|
-|`check_in`|string|not null|
-|`check_out`|string|not null|
+|`check_in`|string|not null, indexed|
+|`check_out`|string|not null, indexed|
 |`cancellation_policy`|string|not null|
 |`pets_allowed`|boolean|not null|
 |`terrain`|string|not null|
@@ -40,7 +40,6 @@
 |Column|Data|Details|
 |:------:|:---:|:-----:|
 |`id`|integer|not null, primary key|
-|`listing_id`|integer|not null, foreign key, indexed|
 |`activity`|string|not null|
 
 ### `Reviews`
@@ -59,6 +58,6 @@
 |`id`|integer|not null, primary key|
 |`listing_id`|integer|not null, foreign key, indexed|
 |`guest_id`|integer|not null, foreign key, indexed|
-|`start_date`|date|not null|
-|`end_date`|date|not null|
-|`num_guests`|integer|not null|
+|`start_date`|date|not null, indexed|
+|`end_date`|date|not null, indexed|
+|`num_guests`|integer|not null, indexed|
