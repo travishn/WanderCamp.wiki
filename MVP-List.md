@@ -24,6 +24,7 @@
 **Estimated Finish Date: 06/11/2018 (1 day)**
   * Logged in users can book a specific listing
   * Logged in users can cancel an existing booking
+  * Logged in users can view past and upcoming bookings
   
 ## 6. Search Listings
 **Estimated Finish Date: 06/13/2018 (2 days)**
@@ -35,7 +36,5 @@
 
 # Bonus
 
-## 8. User Profile
-  * Logged in users can view past and upcoming bookings
-  * Logged in users can add or change their profile picture
+## 8. Listing Creation
   * Logged in users can create, edit, delete their own listings
