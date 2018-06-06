@@ -73,7 +73,7 @@
 
 <br>
 
-[[images/ListingPage2.png]]
+[[images/ListingPage.png]]
 
 * `NewReviewContainer` + `EditReviewContainer`
   * `ReviewForm`
