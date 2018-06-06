@@ -9,7 +9,7 @@
 * `/signup`
 * `/discover` - listings/discover page
 * `/listings/:listingId` - listings show page (includes reviews)
-* `/users/:userId` - (BONUS: profile page with all of user's bookings)
+* `/users/:userId`
 
 ___
 
