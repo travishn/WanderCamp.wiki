@@ -80,6 +80,6 @@
 * Routes: `/#/reviews/new`, `/#/reviews/:reviewId/edit`
 * State: `errors.reviewForm`
 
-<br>`
+<br>
 
 [[images/ReviewPage.png]]
