@@ -32,7 +32,6 @@ ___
 * `DELETE /api/bookings/:listing_id` - deletes booking
 
 ### `Reviews`
-* `GET /api/listings/:listing_id/reviews` - returns all reviews of specific listing
 * `POST /api/listings/:listing_id/reviews` - creates new review for specific listing
-* `PATCH /api/reviews/:listing_id` - updates specific review
-* `DELETE /api/reviews/:listing_id` - deletes specific review
+* `PATCH /api/reviews/:review_id` - updates specific review
+* `DELETE /api/reviews/:review_id` - deletes specific review
