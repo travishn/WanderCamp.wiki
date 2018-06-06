@@ -26,9 +26,6 @@ ___
 ### `Listings`
 * `GET /api/listings` - returns relevant listings (filtered by `data`/`params`)
 * `GET /api/listings/:listing_id` - returns target listing
-* `POST /api/listings` - creates a listing
-* `PATCH /api/listings/:listing_id` - updates specific listing
-* `DELETE /api/listings/:listing_id` - deletes specific listing
 
 ### `Bookings`
 * `POST /api/listings/:listing_id/bookings`- creates booking for specific listing
