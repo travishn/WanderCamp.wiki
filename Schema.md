@@ -51,7 +51,15 @@
 |`id`|integer|not null, primary key|
 |`activity`|string|not null|
 
-### `Listing
+### `ListingActivities`
+|Column|Data|Details|
+|:------:|:---:|:-----:|
+|`id`|integer|not null, primary key|
+|`listing_id`|integer|not null, foreign key, indexed|
+|`activity_id`|integer|not null, foreign key, indexed|
+
+index on `listing_id`, which references the `Listings` table
+index on `activity_id`, which references the `Activities` table
 
 ### `Reviews`
 |Column|Data|Details|
