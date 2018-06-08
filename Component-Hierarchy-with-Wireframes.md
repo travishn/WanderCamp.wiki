@@ -1,4 +1,4 @@
-# HipsterCamp Component Hierarchy
+# WanderCamp Component Hierarchy
 
 ## General
 * `Root`
