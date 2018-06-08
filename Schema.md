@@ -1,4 +1,4 @@
-# HipsterCamp Schema
+# WanderCamp Schema
 
 
 ### `Users`
