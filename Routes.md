@@ -1,4 +1,4 @@
-# HipsterCamp Routes
+# WanderCamp Routes
 
 ## HTML
 * `GET #StaticPagesController#root`
