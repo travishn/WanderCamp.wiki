@@ -1,8 +1,8 @@
-Welcome to the HipsterCamp wiki!
+Welcome to the WanderCamp wiki!
 
-# HipsterCamp Proposal
+# WanderCamp Proposal
 
-[HipsterCamp Live Link]()
+[WanderCamp Live Link]()
 
 [MVP List](mvp-list)
 <br>
