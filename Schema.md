@@ -67,7 +67,7 @@
 |`id`|integer|not null, primary key|
 |`listing_id`|integer|not null, foreign key, indexed|
 |`author_id`|integer|not null, foreign key, indexed|
-|`body`|textarea|not null|
+|`comment`|text|not null|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime||
 
