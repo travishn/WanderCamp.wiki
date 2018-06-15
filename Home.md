@@ -2,7 +2,7 @@ Welcome to the WanderCamp wiki!
 
 # WanderCamp Proposal
 
-[WanderCamp Live Link](https://wandercamp.herokuapp.com/)
+[WanderCamp Live Link!](https://wandercamp.herokuapp.com/)
 
 [MVP List](mvp-list)
 <br>
